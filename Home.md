@@ -1,11 +1,3 @@
-### Yoyoyo
-```swift
-if kasse == hat {
-    mikrofon=true
-}
-```
-
-
 ### Post request example
 	Test URL: http://twinjack.com/mortenjust
 	 
@@ -17,6 +9,7 @@ if kasse == hat {
 		trackName: Deep seas
 
 ### Socket.IO example
+```swift
 	// Socket IO example
 	https://github.com/nuclearace/Socket.IO-Client-Swift
 	let socket = SocketIOClient(socketURL: "https://twinjack.com")
@@ -25,3 +18,4 @@ if kasse == hat {
 	} 
 	socket.on('listener count', function(data) {
 	}
+```
