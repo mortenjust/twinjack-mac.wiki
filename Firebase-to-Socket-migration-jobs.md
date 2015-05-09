@@ -1,3 +1,14 @@
+### Start audience observer 
+```swift
+var djRef = Firebase(url:"https://streamjockey.firebaseio.com/channels/\(dj.name)/listeners/")
+djRef.observeEventType(FEventType.ChildAdded, withBlock: { (snapshot) -> Void in
+    self.delegate?.liveAudienceMemberDidArrive()
+})
+djRef.observeEventType(FEventType.ChildRemoved, withBlock: { (snapshot) -> Void in
+    self.delegate?.liveAudienceMemberDidLeave()
+})
+```
+
 ### Start like observer
 ```swift
         var djRef = Firebase(url:"https://streamjockey.firebaseio.com/channels/\(dj.name)/nowPlaying/likes")
