@@ -11,7 +11,7 @@ POST request to https://twinjack.com/new-song
 ```
 
 ### Socket.IO example
-```swift
+```javascript
 // Socket IO example
 https://github.com/nuclearace/Socket.IO-Client-Swift
 let socket = SocketIOClient(socketURL: "https://twinjack.com")
