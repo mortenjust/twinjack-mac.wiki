@@ -1,4 +1,5 @@
 ### Track started
+Socket event: ? 
 ```swift
 var djRef = Firebase(url:"https://streamjockey.firebaseio.com/channels/\(dj.name)")
 
@@ -15,6 +16,7 @@ djRef.updateChildValues(data)
 ```
 
 ### Track paused
+Socket event: 
 ```swift
 var djRef = Firebase(url:"https://streamjockey.firebaseio.com/channels/\(dj.name)")
 let data = ["isLive":false, "nowPlaying":""]
@@ -22,6 +24,7 @@ djRef.updateChildValues(data)
 ```
 
 ### Start audience observers
+Socket event: `listener count`?
 ```swift
 // People coming
 var djRef = Firebase(url:"https://streamjockey.firebaseio.com/channels/\(dj.name)/listeners/")
@@ -35,6 +38,7 @@ djRef.observeEventType(FEventType.ChildRemoved, withBlock: { (snapshot) -> Void 
 ```
 
 ### Start like observer
+Socket event: ? 
 ```swift
 var djRef = Firebase(url:"https://streamjockey.firebaseio.com/channels/\(dj.name)/nowPlaying/likes")
 djRef.observeEventType(FEventType.ChildAdded, withBlock: { (snapshot) -> Void in
@@ -43,6 +47,7 @@ djRef.observeEventType(FEventType.ChildAdded, withBlock: { (snapshot) -> Void in
 ```
 
 ### Update DJ profile with Twitter data
+Socket event: ?
 ```swift
 var djRef = Firebase(url:"https://streamjockey.firebaseio.com/djs/\(dj.name)/")
 let data:NSDictionary = [
