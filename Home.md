@@ -1,3 +1,11 @@
+### Yoyoyo
+```swift
+if kasse == hat {
+    mikrofon=true
+}
+```
+
+
 ### Post request example
 	Test URL: http://twinjack.com/mortenjust
 	 
