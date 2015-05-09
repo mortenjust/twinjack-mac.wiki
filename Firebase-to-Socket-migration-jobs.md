@@ -1,9 +1,34 @@
-### Start audience observer 
+### Track started
 ```swift
+var djRef = Firebase(url:"https://streamjockey.firebaseio.com/channels/\(dj.name)")
+
+let data = ["isLive" : true, "nowPlaying" : ["artist":track.artist!,
+    "trackName":track.name!,
+    "album":track.album!,
+    "duration":track.duration!,
+    "popularity":track.popularity!,
+    "position":track.position!,
+    "uri":track.uri!,
+    "timePressedPlay":NSDate.timeIntervalSinceReferenceDate()]]
+
+djRef.updateChildValues(data)
+```
+
+### Track paused
+```swift
+var djRef = Firebase(url:"https://streamjockey.firebaseio.com/channels/\(dj.name)")
+let data = ["isLive":false, "nowPlaying":""]
+djRef.updateChildValues(data)
+```
+
+### Start audience observers
+```swift
+// People coming
 var djRef = Firebase(url:"https://streamjockey.firebaseio.com/channels/\(dj.name)/listeners/")
 djRef.observeEventType(FEventType.ChildAdded, withBlock: { (snapshot) -> Void in
     self.delegate?.liveAudienceMemberDidArrive()
 })
+// People going
 djRef.observeEventType(FEventType.ChildRemoved, withBlock: { (snapshot) -> Void in
     self.delegate?.liveAudienceMemberDidLeave()
 })
