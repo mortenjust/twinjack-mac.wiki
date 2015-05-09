@@ -1,4 +1,12 @@
-## 
+## Start like observer
+### Firebase version
+```swift
+        var djRef = Firebase(url:"https://streamjockey.firebaseio.com/channels/\(dj.name)/nowPlaying/likes")
+        djRef.observeEventType(FEventType.ChildAdded, withBlock: { (snapshot) -> Void in
+            self.delegate?.liveAudienceMemberDidLike()
+        })
+```
+
 
 ## Update DJ profile with Twitter data
 
