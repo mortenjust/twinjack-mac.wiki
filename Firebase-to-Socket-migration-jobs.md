@@ -1,5 +1,4 @@
-## Start like observer
-### Firebase version
+### Start like observer
 ```swift
         var djRef = Firebase(url:"https://streamjockey.firebaseio.com/channels/\(dj.name)/nowPlaying/likes")
         djRef.observeEventType(FEventType.ChildAdded, withBlock: { (snapshot) -> Void in
@@ -8,9 +7,7 @@
 ```
 
 
-## Update DJ profile with Twitter data
-
-### Firebase version:
+### Update DJ profile with Twitter data
 ```swift
             var djRef = Firebase(url:"https://streamjockey.firebaseio.com/djs/\(dj.name)/")
             let data:NSDictionary = [
