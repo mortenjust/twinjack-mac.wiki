@@ -24,7 +24,9 @@ djRef.updateChildValues(data)
 ```
 
 ### Start audience observers
-Socket event: socket.on('listener count')
+Socket event fired when people are leaving and joining: socket.on('listener count')
+Socket event when people are joining: socket.on('listener joined')
+Socket event when people are leaving: socket.on('listener left')
 ```swift
 // People coming
 var djRef = Firebase(url:"https://streamjockey.firebaseio.com/channels/\(dj.name)/listeners/")
