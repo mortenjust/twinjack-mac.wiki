@@ -20,9 +20,8 @@ Your Consumer Key: 5d2a334bd39ff435bc89fbd7af0a6aa6
 Your Shared Secret: hOZJa338T1mslT4JbHoOcA
 ```
 
-### 
+### Lastfm
 ```
-Lastfm
 Lastjockey
 API Key: f7ecdd9878046caa63b28d596a2fd560
 Secret: is 16128c97670ab11dcc2cb8c13794ebf4
