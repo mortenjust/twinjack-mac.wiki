@@ -6,7 +6,8 @@ Consumer Secret (API Secret) sxvfBXkF0Hr3pSdDpOBLmV9HxvMtBqqY9xByBx0QJjVdWEPPCY
 ```
 
 ### Spotify app
-```Client ID
+```
+Client ID
 55b96bbce42447c2a4c7c5f34a00126f
 Client Secret
 e9b72e610ac644659be8cd9e24afb05d```
