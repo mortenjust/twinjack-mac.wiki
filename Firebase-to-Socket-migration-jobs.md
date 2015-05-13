@@ -1,4 +1,6 @@
 ### Auth
+**Important step: After authenticating, DJ can change song, pause song and resume song.**
+
 Socket event: socket.emit('auth', { key: 'twitter-key', secret: 'twitter-secret' })
 ```javascript
 socket.on('connect', function() {
