@@ -1,5 +1,14 @@
+### Auth
+Socket event: socket.emit('auth', { key: 'twitter-key', secret: 'twitter-secret' })
+```javascript
+socket.on('connect', function() {
+   socket.emit('auth', { key: '', secret: '' });
+   socket.emit('join', { room: '' });
+});
+```
+
 ### Track started
-Socket event: ? 
+Socket event: socket.emit('new song', { artist: '', album: '', trackName: '' })
 ```swift
 var djRef = Firebase(url:"https://streamjockey.firebaseio.com/channels/\(dj.name)")
 
@@ -58,7 +67,7 @@ djRef.observeEventType(FEventType.ChildAdded, withBlock: { (snapshot) -> Void in
 ```
 
 ### Update DJ profile with Twitter data
-Socket event: **No need, it happens automatically.**
+Socket event: **No need, it happens automatically when authenticating.**
 ```swift
 var djRef = Firebase(url:"https://streamjockey.firebaseio.com/djs/\(dj.name)/")
 let data:NSDictionary = [
