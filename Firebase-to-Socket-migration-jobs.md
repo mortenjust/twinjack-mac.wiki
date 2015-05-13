@@ -27,12 +27,15 @@ djRef.updateChildValues(data)
 ```
 
 ### Track paused
-Socket event: socket.emit('paused')
+Socket event: socket.emit('pause song')
 ```swift
 var djRef = Firebase(url:"https://streamjockey.firebaseio.com/channels/\(dj.name)")
 let data = ["isLive":false, "nowPlaying":""]
 djRef.updateChildValues(data)
 ```
+
+### Track resume
+Socket event: socket.emit('resume song')
 
 ### Start audience observers
 Socket events:
