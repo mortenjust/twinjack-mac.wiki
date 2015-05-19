@@ -69,6 +69,7 @@ djRef.observeEventType(FEventType.ChildRemoved, withBlock: { (snapshot) -> Void 
 Socket event:
 ```javascript
 socket.on('like')
+socket.on('new like with count') // Useful in Mac OSX app.
 ```
 
 ```swift
