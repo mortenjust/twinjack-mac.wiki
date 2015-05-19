@@ -48,6 +48,9 @@ socket.on('listener joined')
 
 // People leaving
 socket.on('listener left')
+
+// Play applause
+socket.on('play applause')
 ```
 
 ```swift
@@ -63,7 +66,11 @@ djRef.observeEventType(FEventType.ChildRemoved, withBlock: { (snapshot) -> Void 
 ```
 
 ### Start like observer
-Socket event: ? 
+Socket event:
+```javascript
+socket.on('like')
+```
+
 ```swift
 var djRef = Firebase(url:"https://streamjockey.firebaseio.com/channels/\(dj.name)/nowPlaying/likes")
 djRef.observeEventType(FEventType.ChildAdded, withBlock: { (snapshot) -> Void in
