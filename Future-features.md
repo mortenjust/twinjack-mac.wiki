@@ -1,6 +1,10 @@
 ### Prioritized
 
 ### Not yet prioritized
+* Log in with Facebook
+* Log in with Spotify
+* Let audience log in so DJ can see who's there
+* Let audience and DJ chat on top of the video (Periscope-style)
 * DJ with Rdio
 * DJ with Youtube
 * DJ with iTunes
