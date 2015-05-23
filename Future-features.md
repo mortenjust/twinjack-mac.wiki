@@ -1,6 +1,10 @@
 ### Prioritized for Release 1.2 (timed with second appstore release)
 * Show when DJ has opened Spotify
 
+### Activities outside of code
+* Famous DJ live session
+* Facebook, Twitter presence
+
 ### Not yet prioritized
 * Log in with Facebook
 * Log in with Spotify
