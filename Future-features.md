@@ -1,4 +1,5 @@
-### Prioritized
+### Prioritized for Release 1.2 (timed with second appstore release)
+* Show when DJ has opened Spotify
 
 ### Not yet prioritized
 * Log in with Facebook
