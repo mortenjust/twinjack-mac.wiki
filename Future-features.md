@@ -21,6 +21,7 @@
 * Live speech to live sessions
 * Record podcasts with music
 * Listen to podcasts with music
+* Twinjack for streaming movies
 
 ### Activities outside of code
 * Famous DJ live session
