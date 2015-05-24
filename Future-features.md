@@ -5,10 +5,10 @@
 * Growth: Tweet this session, button
 * Growth: Option to automatically tweet about a new session
 * Growth: Automatically open on Mac startup
-** Be a an icon in the status bar, like Dropbox
+ * Be a an icon in the status bar, like Dropbox
 * Growth: Let listeners authorize with twitter
-** Show who they are
-** One-click tweet about this dj session
+ * Show who they are
+ * One-click tweet about this dj session
 * Let audience log in so DJ can see who's there
 * Let audience and DJ chat on top of the video (Periscope-style)
 * Let people listen to a historical DJ session
