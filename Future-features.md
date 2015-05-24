@@ -1,7 +1,7 @@
 ### Prioritized for Release 1.2 (timed with second appstore release)
 * Show when DJ has opened Spotify
 
-### Not yet prioritized
+### Rough prioritization
 * Growth: Tweet this session, button
 * Growth: Option to automatically tweet about a new session
 * Growth: Automatically open on Mac startup
