@@ -79,6 +79,14 @@ djRef.observeEventType(FEventType.ChildAdded, withBlock: { (snapshot) -> Void in
 })
 ```
 
+### Live chat, one-way
+Socket event:
+```javascript
+// Always send the whole message, but can be as-you-write.
+socket.emit('live chat', {'message':'besked'});
+socket.emit('live chat', {'message':'be'}); -> socket.emit('live chat', {'message':'bes'});
+```
+
 ### Update DJ profile with Twitter data
 Socket event: **No need, it happens automatically when authenticating.**
 ```swift
