@@ -34,6 +34,12 @@ let data = ["isLive":false, "nowPlaying":""]
 djRef.updateChildValues(data)
 ```
 
+### Track started with inline auth
+Socket event: socket.emit('auth and new song', { key: 'twitter-key', secret: 'twitter-secret', artist: '', album: '', trackName: '' })
+
+### Track paused with inline auth
+Socket event: socket.emit('pause song', { key: 'twitter-key', secret: 'twitter-secret' })
+
 ### Track resume
 Socket event: socket.emit('resume song')
 
@@ -86,6 +92,11 @@ Socket event:
 socket.emit('live chat', {'message':'besked'});
 socket.emit('live chat', {'message':'be'}); -> socket.emit('live chat', {'message':'bes'});
 ```
+
+### Debug info and errors
+socket.on('reconnect auth now') // Fired when auth session has timed out or auth not established.
+socket.on('wrong data') // Fired when passed wrong params to auth events.
+socket.on('logged in') // Fired when auth is established.
 
 ### Update DJ profile with Twitter data
 Socket event: **No need, it happens automatically when authenticating.**
